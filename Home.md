@@ -6,13 +6,13 @@
 ## Оглавление
 0. [Команда](#Команда)
 1. [Задача](#Задача)
-2. [Архитектура](#Архитектура)
-3. [Описание решения](#Описание-решения)
-4. [Описание Backend](#Описание-Backend)
-5. [Описание Frontend](#Описание-Frontend)
-6. [Развёртывание решения](#Развёртывание-решения)
-7. [Описание структуры папок проекта](#Описание-структуры-папок-проекта)
-8. [Запуск](#Запуск)
+2. [Описание решения](#Описание-решения)
+3. [Описание структуры папок проекта](#Описание-структуры-папок-проекта)
+
+1. [Описание Backend](https://github.com/bd240897/kaspersky-hack/wiki/API-&-Backend)
+2. [Как ближе познакомится с нашим проектом](https://github.com/bd240897/kaspersky-hack/wiki/Demo)
+3. [Описание Frontend](https://github.com/bd240897/kaspersky-hack/wiki/Frontend)
+4. [Архитектура](https://github.com/bd240897/kaspersky-hack/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0)
 
 ## Команда
 1. [Дмитрий Борисов](https://t.me/DmitriiBorisov) - backend/frontend
@@ -35,57 +35,7 @@
 
 Наше решение представляет собой веб приложение, призванное решить проблему по уходу за домашним питомцем, а именно, позволить пользователям быстро определить заболевание питомца по фотографии экскрементов.
 
-[:arrow_up:Оглавление](#Оглавление)
-
-## Архитектура
-    python 3.8
-    backend - django rest framework
-    forntend - vue.js
-    database - sqlite3
-
-[:arrow_up:Оглавление](#Оглавление)
-
-## Описание Backend
-
-Backend, реализованный на `Django`, нахоодится в папке `api`.
-Ниже представлены возможности нашего API
-
-### документация к API
-
-##### `create user`
-    method: POST
-    link: http://127.0.0.1:8000/api/v1/auth/users/
-    data-parametrs: username password
-
-##### `login`
-    method: POST
-    link: http://127.0.0.1:8000/auth/token/login/
-    data-parametrs: username password
-
-##### `user list`
-    method: GET
-    link: http://127.0.0.1:8000/api/v1/auth/users/
-
-##### `logout`
-    method: POST
-    link: http://127.0.0.1:8000/auth/token/logout/
-
-##### `user infos`
-    method: GET
-    link: http://127.0.0.1:8000/api/v1/auth/users/me/
-
-[:arrow_up:Оглавление](#Оглавление)
-
-## Описание Frontend
-
-Нами был использован `framefork` `vue.js` для создания приложения.
-
-[:arrow_up:Оглавление](#Оглавление)
-
 ## Описание структуры папок проекта
-
-Размеченные шаблоны страниц для нашего приложения находятся в папке `templates`.
-В задании был использован `bootstrap` framefork
 
 - **api** - Файлы для бэкенда
   - api - папка с настройками проекта
@@ -100,5 +50,5 @@ Backend, реализованный на `Django`, нахоодится в па�
 - **html_templates** - сверстанные шаблоны
 - **materials** - Видео работы и дополнительные материала
 
-[:arrow_up:Оглавление](#Оглавление)
+[:arrow_up:Домашняя страница](https://github.com/bd240897/kaspersky-hack/wiki)
 
